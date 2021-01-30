@@ -1,9 +1,6 @@
 ## Network Connectivity Testing
 
-Record the following for the ipconfig, ping, tracert, and nslookup commands:What information does each command provide?, How do you use each one?
-Document how you open a command prompt on Windows.
-
-THe lab "Lab 1-1: Network Connectivity Testing" was asking the student to test the following commands: ipconfig, tracert, nslookup, and ping and then records specific findings within the application search. 
+The lab "Lab 1-1: Network Connectivity Testing" was asking the student to test the following commands: ipconfig, tracert, nslookup, and ping and then records specific findings within the application search. 
 
 - ipconfig: The console application program, "ipconfig" allows the user to view their network connections and the network and IP addresses. If the user wishes to view a more in-depth visual of their connections and networking information the command "ipconfig/all" can be entered into the command prompt. This will show more such as the MAC address, DNS, and etc.. To use the command, a user would type either {ipconfig} or {ipconfig/all}. 
 
