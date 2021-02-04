@@ -1,5 +1,7 @@
 # Lab 2.1
 
+The lab focused on using Packet Tracer to build a networking system connecting switches with workstations. The lab additionally asked the student to use a command prompt to test the connection between PC(0) and PC(1) by sending an echo request through the cables and switch.
+
 **How do you deploy workstations and switches in Packet Tracer?**
 
 You can deploy both workstations and switches by clicking on network devices located on the bottom left of the application. There were different sections for workstations, switches, routers, and more. You simply click and drag the network device onto the template. 
@@ -27,6 +29,8 @@ To access the command prompt, you first left click on the workstation that you w
 The /ping command allows me to test the connection between my workstation and the network IP address to see if the connection is live and/or to see if I can get a response. 
 
 ## Part #2:
+
+In this lab, the user used WireShark and the filter "ICMP" to collect the Source and Destination MAC addresses. The user additionally was asked to find the MAC address of their personal workstation and the (Router) Default Gateway. 
 
 **ICMP Ping Request: What are the source and destination MAC addresses**
 
