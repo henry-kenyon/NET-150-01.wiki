@@ -1,3 +1,5 @@
+Lab #1
+
 **How do you deploy workstations and switches in Packet Tracer?**
 
 You can deploy both workstations and switches by clicking on network devices located on the bottom left of the application. There were different sections for workstations, switches, routers, and more. You simply click and drag the network device onto the template. 
