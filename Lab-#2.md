@@ -15,6 +15,7 @@ You can deploy cables by clicking on the lightning bolt located on the bottom le
 To access the command prompt, you first left click on the workstation that you want to use. There is a bar on the top that has different sections. You click on the command prompt application. 
 
 # Lab 2.2
+In this lab, the user used WireShark and the filter "ICMP" to collect the Source and Destination MAC addresses. The user additionally was asked to find the MAC address of their personal workstation and the (Router) Default Gateway. 
 
 ## Part #1:
 
@@ -29,8 +30,6 @@ To access the command prompt, you first left click on the workstation that you w
 The /ping command allows me to test the connection between my workstation and the network IP address to see if the connection is live and/or to see if I can get a response. 
 
 ## Part #2:
-
-In this lab, the user used WireShark and the filter "ICMP" to collect the Source and Destination MAC addresses. The user additionally was asked to find the MAC address of their personal workstation and the (Router) Default Gateway. 
 
 **ICMP Ping Request: What are the source and destination MAC addresses**
 
