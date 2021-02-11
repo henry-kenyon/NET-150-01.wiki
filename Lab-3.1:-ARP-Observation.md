@@ -1,6 +1,6 @@
 # Lab 3.1: ARP Observation
 
-Summary
+This lab was focused on observing Address Resolution Protocol operations and drawing conclusions on how Layer 2 (MAC) and Layer 3 (IP) addresses interoperate.
 
 **How to open an Admin Command Prompt**
 
