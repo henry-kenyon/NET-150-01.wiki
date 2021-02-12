@@ -23,5 +23,14 @@ No, there are no IP addresses assigned on the switch.
 | 00d0.ff91.46ee | Fa0/4 |
 | 00e0.f760.c784 | Fa0/3 |
 
+**How do you assign IP addresses and subnet masks to PCs in Packet Tracer?**
 
+The user would right-click on the pc, click on the port/NIC you're going to be using (in my case, I used the ethernet one), and then you just enter the corresponding information into the boxes asking for the IP address and Subnet Masks. 
 
+**How do you enter admin mode on the CLI in Packet Tracer?**
+
+The user would enter "enable" into the command line and that would put the user into "root" mode. This allows the user to make administrative commands. 
+
+**How can you view the MAC address table from the CLI in Packet Tracer?**
+
+The user would enter into the command line on the CLI `show mac-address-table`, this command allows the user to see the MAC addresses and the ports that the computers/MAC addresses are assigned to. 
