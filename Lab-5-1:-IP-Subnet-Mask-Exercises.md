@@ -8,7 +8,7 @@ You take the decimals (8 bits), find the specific IP address octet you're trying
 
 * How do you find the network and host ID within an IP address?
 
-You can look at the subnet address, for example (255.255.255.0) (192.168.10.12/24) this tells me that 192.128.10 would be the network address and the 12 would be the host ID.
+You can look at the subnet address, for example (255.255.255.0) (192.168.10.12/24) this tells me that 192.128 would be the network address, the 10 would be the subnet address, and the 12 would be the host ID.
 
 * How do you create a subnet ID within an IP address?
 
