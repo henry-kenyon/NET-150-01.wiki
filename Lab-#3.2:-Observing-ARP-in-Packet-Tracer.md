@@ -1,5 +1,6 @@
 # Lab #3.2: Observing ARP in Packet Tracer
 
+This lab is having the user go over the fundamentals of ARP and how the requests/responses function within a network. The lab also goes over basic networking fundamentals and how to assign system specific networking information. 
 
 **Question #1: What is the MAC address of PC0?**
 
