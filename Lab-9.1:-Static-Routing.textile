@@ -2,6 +2,10 @@
 
 This lab was covering how to create a networking environment where routes can send data to network devices that are on different routers. How to create paths, and how they communicate with each other to send data packets to computers. 
 
+* How do you enter "config mode" from the command-line interface of a router?
+The user would open the router's interface, go to the CLI, and enter 'config", and then "terminal"
+* How do you enter a static route through the command-line interface (i.e., what command do you use, and what information does the command include?)
+The user would need the IP address of the route from their default gateway and the route to the next hop in the network to the next default gateway. I typically use the config tab and enter the information through the static drop-down. 
 * What is the PC's IP address and Default Gateway?
 Default Gateway: 192.168.30.1
 IP address: 192.168.30.3
