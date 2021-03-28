@@ -1,0 +1,25 @@
+#Lab 9.1: Static Routing:
+
+This lab was covering how to create a networking environment where routes can send data to network devices that are on different routers. How to create paths, and how they communicate with each other to send data packets to computers. 
+
+* What is the PC's IP address and Default Gateway?
+Default Gateway: 192.168.30.1
+IP address: 192.168.30.3
+* Can you ping the Default Gateway?
+Yes
+* Can you ping PC1?
+Yes
+* Can you ping any other PC's (2-5)?
+No
+* Why do you think the pings to other networks fail?
+Because computers 2-5 are on different gateways. 
+* Explain what the command output is showing(R1).
+The command output is showing the IP addresses that are associated with routes and the ports that the IP addresses are associated with. It shows that the networks are connected and have static IP addresses. 
+* Explain what the command output is showing(R3).
+This router is showing basically the same thing as (R1), Except there are 3 static routes instead of just 2 for R1. 
+* What are the ip route commands for R3?
+192.168.30.0/24 via 10.10.10.1
+192.168.20.0/24 via 10.10.10.1
+10.10.20.0/24 via 10.10.10.1
+* Imagine a larger internet network with 25 different network segments (subnets).  Answer the following question: What would the challenge be with using "static routes"?
+I feel that the challenge of using static routes on a large, 25 segmented network, would be trying to configure all of the routes that a router(s) would need to take to reach other routers. That seems like a very painstakingly long task. 
