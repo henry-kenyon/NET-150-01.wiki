@@ -1,4 +1,4 @@
-#Lab 9.1: Static Routing:
+Lab 9.1: Static Routing:
 
 This lab was covering how to create a networking environment where routes can send data to network devices that are on different routers. How to create paths, and how they communicate with each other to send data packets to computers. 
 
