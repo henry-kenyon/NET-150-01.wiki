@@ -1,0 +1,20 @@
+Lab #10.1: RIP Lab
+
+Lab Questions
+
+* Describe what is included in the packet details for the RIP v2 protocol section
+The Network Address from R1, Subnet Mask, and the next hop in the route to communicate with.
+
+Special Questions
+
+* How do you enable RIPv2 on a router/Cisco?
+Enter the CLI within the router, “enable”, “Config Terminal”, “router rip”, “version 2”, “network “address”. 
+
+* What networks should a RIP-enabled router advertise?
+The networks that should be represented in a RIP-enabled router should be the networks of routers that are part of the network. The 2 main networks that should be included are the network addresses of the routers that are connected to both interfaces of the router. 
+
+* What command do you use to advertise a network?
+You should use the commands to enable RIPv2. The routers will send out the tables after 30 seconds of being configured. They will only send the tables again if the information has been updated. 
+
+* How do you view the PDU details of a packet in Simulation Mode?
+You click on the packet in the simulation menu and then click on the “PDU” tab on the top of the pop-out window. 
