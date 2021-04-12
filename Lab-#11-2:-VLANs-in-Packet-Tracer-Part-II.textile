@@ -1,0 +1,6 @@
+**VLANs in Packet Tracer Part II**
+In this lab, we were able to connect other switches together through the use of routers. We were then able to allow computers that were on different VLAN's to communicate with each other. 
+
+
+**What is required for devices on different VLANs to ping each other?**
+Devices need to be connected to a router. 
